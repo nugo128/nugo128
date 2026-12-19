@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+<title id="t">Nugzari Rostiashvili — Full-stack .NET + Angular developer</title>
+<desc id="d">Booking systems, admin dashboards and internal tools — built fast, tested, handed over cleanly.</desc>
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F4F8F6"/><stop offset="1" stop-color="#E6F0EC"/></linearGradient>
+<linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F4F8F6" stop-opacity="1"/><stop offset="0.35" stop-color="#F4F8F6" stop-opacity="0.5"/><stop offset="0.7" stop-color="#F4F8F6" stop-opacity="0"/></linearGradient>
+<clipPath id="clip"><rect x="0.5" y="0.5" width="1199" height="299" rx="18"/></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="1199" height="299" rx="18" fill="#F4F8F6" stroke="#D9E7E2"/>
+<g clip-path="url(#clip)">
+<line x1="620" y1="34" x2="1200" y2="34" stroke="#D3E3DD" stroke-width="1"/>
+<line x1="620" y1="67" x2="1200" y2="67" stroke="#D3E3DD" stroke-width="1"/>
+<line x1="620" y1="100" x2="1200" y2="100" stroke="#D3E3DD" stroke-width="1"/>
+<line x1="620" y1="133" x2="1200" y2="133" stroke="#D3E3DD" stroke-width="1"/>
+<line x1="620" y1="166" x2="1200" y2="166" stroke="#D3E3DD" stroke-width="1"/>
+<line x1="620" y1="199" x2="1200" y2="199" stroke="#D3E3DD" stroke-width="1"/>
+<line x1="620" y1="232" x2="1200" y2="232" stroke="#D3E3DD" stroke-width="1"/>
+<line x1="620" y1="265" x2="1200" y2="265" stroke="#D3E3DD" stroke-width="1"/>
+<line x1="620" y1="298" x2="1200" y2="298" stroke="#D3E3DD" stroke-width="1"/>
+<line x1="660" y1="0" x2="660" y2="300" stroke="#D3E3DD" stroke-width="1"/>
+<line x1="788" y1="0" x2="788" y2="300" stroke="#D3E3DD" stroke-width="1"/>
+<line x1="916" y1="0" x2="916" y2="300" stroke="#D3E3DD" stroke-width="1"/>
+<line x1="1044" y1="0" x2="1044" y2="300" stroke="#D3E3DD" stroke-width="1"/>
+<line x1="1172" y1="0" x2="1172" y2="300" stroke="#D3E3DD" stroke-width="1"/>
+<line x1="1300" y1="0" x2="1300" y2="300" stroke="#D3E3DD" stroke-width="1"/>
+<text x="650" y="47" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10" fill="#6C817C" opacity="0.8">9:00</text>
+<text x="650" y="80" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10" fill="#6C817C" opacity="0.8">10:00</text>
+<text x="650" y="113" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10" fill="#6C817C" opacity="0.8">11:00</text>
+<text x="650" y="146" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10" fill="#6C817C" opacity="0.8">12:00</text>
+<text x="650" y="179" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10" fill="#6C817C" opacity="0.8">13:00</text>
+<text x="650" y="212" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10" fill="#6C817C" opacity="0.8">14:00</text>
+<text x="650" y="245" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10" fill="#6C817C" opacity="0.8">15:00</text>
+<text x="650" y="278" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10" fill="#6C817C" opacity="0.8">16:00</text>
+<rect x="666" y="37.0" width="116" height="27.0" rx="6" fill="#CFE6DF"/>
+<rect x="675" y="45.0" width="49" height="5" rx="2.5" fill="#0D5C54" opacity="0.55"/>
+<rect x="666" y="86.5" width="116" height="60.0" rx="6" fill="#9CCBC0"/>
+<rect x="675" y="94.5" width="49" height="5" rx="2.5" fill="#0D5C54" opacity="0.55"/>
+<rect x="675" y="104.5" width="72" height="4" rx="2" fill="#0D5C54" opacity="0.33"/>
+<rect x="666" y="169.0" width="116" height="27.0" rx="6" fill="#CFE6DF"/>
+<rect x="675" y="177.0" width="49" height="5" rx="2.5" fill="#0D5C54" opacity="0.55"/>
+<rect x="666" y="218.5" width="116" height="43.5" rx="6" fill="#9CCBC0"/>
+<rect x="675" y="226.5" width="49" height="5" rx="2.5" fill="#0D5C54" opacity="0.55"/>
+<rect x="675" y="236.5" width="72" height="4" rx="2" fill="#0D5C54" opacity="0.33"/>
+<rect x="794" y="53.5" width="116" height="43.5" rx="6" fill="#CFE6DF"/>
+<rect x="803" y="61.5" width="49" height="5" rx="2.5" fill="#0D5C54" opacity="0.55"/>
+<rect x="803" y="71.5" width="72" height="4" rx="2" fill="#0D5C54" opacity="0.33"/>
+<rect x="794" y="119.5" width="116" height="27.0" rx="6" fill="#CFE6DF"/>
+<rect x="803" y="127.5" width="49" height="5" rx="2.5" fill="#0D5C54" opacity="0.55"/>
+<rect x="794" y="152.5" width="116" height="60.0" rx="6" fill="#2E7D72"/>
+<rect x="803" y="160.5" width="49" height="5" rx="2.5" fill="#FFFFFF" opacity="0.85"/>
+<rect x="803" y="170.5" width="72" height="4" rx="2" fill="#FFFFFF" opacity="0.51"/>
+<rect x="794" y="251.5" width="116" height="27.0" rx="6" fill="#9CCBC0"/>
+<rect x="803" y="259.5" width="49" height="5" rx="2.5" fill="#0D5C54" opacity="0.55"/>
+<rect x="922" y="37.0" width="116" height="60.0" rx="6" fill="#CFE6DF"/>
+<rect x="931" y="45.0" width="49" height="5" rx="2.5" fill="#0D5C54" opacity="0.55"/>
+<rect x="931" y="55.0" width="72" height="4" rx="2" fill="#0D5C54" opacity="0.33"/>
+<rect x="922" y="109.6" width="116" height="27.0" rx="6" fill="#9CCBC0"/>
+<rect x="931" y="117.6" width="49" height="5" rx="2.5" fill="#0D5C54" opacity="0.55"/>
+<rect x="922" y="169.0" width="116" height="43.5" rx="6" fill="#CFE6DF"/>
+<rect x="931" y="177.0" width="49" height="5" rx="2.5" fill="#0D5C54" opacity="0.55"/>
+<rect x="931" y="187.0" width="72" height="4" rx="2" fill="#0D5C54" opacity="0.33"/>
+<rect x="922" y="235.0" width="116" height="43.5" rx="6" fill="#9CCBC0"/>
+<rect x="931" y="243.0" width="49" height="5" rx="2.5" fill="#0D5C54" opacity="0.55"/>
+<rect x="931" y="253.0" width="72" height="4" rx="2" fill="#0D5C54" opacity="0.33"/>
+<rect x="1050" y="70.0" width="116" height="27.0" rx="6" fill="#9CCBC0"/>
+<rect x="1059" y="78.0" width="49" height="5" rx="2.5" fill="#0D5C54" opacity="0.55"/>
+<rect x="1050" y="119.5" width="116" height="60.0" rx="6" fill="#0D5C54"/>
+<rect x="1059" y="127.5" width="49" height="5" rx="2.5" fill="#FFFFFF" opacity="0.85"/>
+<rect x="1059" y="137.5" width="72" height="4" rx="2" fill="#FFFFFF" opacity="0.51"/>
+<rect x="1050" y="202.0" width="116" height="27.0" rx="6" fill="#CFE6DF"/>
+<rect x="1059" y="210.0" width="49" height="5" rx="2.5" fill="#0D5C54" opacity="0.55"/>
+<rect x="1050" y="241.6" width="116" height="36.9" rx="6" fill="#9CCBC0"/>
+<rect x="1059" y="249.6" width="49" height="5" rx="2.5" fill="#0D5C54" opacity="0.55"/>
+<rect x="1059" y="259.6" width="72" height="4" rx="2" fill="#0D5C54" opacity="0.33"/>
+<rect x="1178" y="43.6" width="116" height="43.5" rx="6" fill="#9CCBC0"/>
+<rect x="1187" y="51.6" width="49" height="5" rx="2.5" fill="#0D5C54" opacity="0.55"/>
+<rect x="1187" y="61.6" width="72" height="4" rx="2" fill="#0D5C54" opacity="0.33"/>
+<rect x="1178" y="103.0" width="116" height="27.0" rx="6" fill="#CFE6DF"/>
+<rect x="1187" y="111.0" width="49" height="5" rx="2.5" fill="#0D5C54" opacity="0.55"/>
+<rect x="1178" y="152.5" width="116" height="43.5" rx="6" fill="#2E7D72"/>
+<rect x="1187" y="160.5" width="49" height="5" rx="2.5" fill="#FFFFFF" opacity="0.85"/>
+<rect x="1187" y="170.5" width="72" height="4" rx="2" fill="#FFFFFF" opacity="0.51"/>
+<rect x="1178" y="218.5" width="116" height="60.0" rx="6" fill="#CFE6DF"/>
+<rect x="1187" y="226.5" width="49" height="5" rx="2.5" fill="#0D5C54" opacity="0.55"/>
+<rect x="1187" y="236.5" width="72" height="4" rx="2" fill="#0D5C54" opacity="0.33"/>
+<line x1="656" y1="142.9" x2="1200" y2="142.9" stroke="#D9622B" stroke-width="2"/>
+<circle cx="660" cy="142.9" r="4.5" fill="#D9622B"/>
+<rect x="580" y="0" width="200" height="300" fill="url(#fade)"/>
+</g>
+<rect x="56" y="64" width="34" height="5" rx="2.5" fill="#0D5C54"/>
+<text x="56" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="-0.5" fill="#0B2724">Nugzari Rostiashvili</text>
+<text x="56" y="160" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#0D5C54">Full-stack .NET + Angular developer</text>
+<text x="56" y="206" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="17" fill="#3E5550">Booking systems, admin dashboards and internal tools —</text>
+<text x="56" y="230" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="17" fill="#3E5550">built fast, tested, handed over cleanly.</text>
+<rect x="0.5" y="0.5" width="1199" height="299" rx="18" fill="none" stroke="#D9E7E2"/>
+</svg>
