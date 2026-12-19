@@ -17,7 +17,9 @@
 - **Admin dashboards** — data grids, filters, stats and the everyday actions your team clicks all day.
 - **Internal tools** — replace the spreadsheet or the slow legacy screen with something fast and tested.
 
-## Featured project
+## Projects
+
+### 1. Clinic booking dashboard
 
 <p>
 <a href="https://nugo128.github.io/clinic-booking-demo/">
@@ -34,10 +36,39 @@ Undo, keyboard shortcuts, light/dark themes and a real phone layout, covered by 
 
 **[Live demo →](https://nugo128.github.io/clinic-booking-demo/)** · [Code](https://github.com/nugo128/clinic-booking-demo)
 
-## Coming next
+### 2. Clinic booking — full-stack
 
-- **Full-stack version** of the clinic app — ASP.NET Core API, database, login and background jobs.
-- **Legacy upgrade case study** — taking an outdated app to a current stack, step by step.
+<p>
+<a href="https://nugo128.github.io/clinic-booking-fullstack/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/fullstack-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/fullstack-light.png">
+    <img alt="Full-stack clinic booking app: day schedule with a signed-in front-desk user, and the phone layout" src="assets/fullstack-light.png" width="100%">
+  </picture>
+</a>
+</p>
+
+**The same product with a real back end** — ASP.NET Core (.NET 10) Minimal API and Angular 22 (signals, zoneless): sign-in with front-desk / doctor / admin roles, server-side booking rules shared with the browser, a background reminder job, an audit log, Docker and CI.<br>
+The live demo runs the Angular app in the browser with an in-memory back end; the API runs locally with one command.
+
+**[Live demo →](https://nugo128.github.io/clinic-booking-fullstack/)** · [Code](https://github.com/nugo128/clinic-booking-fullstack)
+
+### 3. Legacy upgrade case study
+
+<p>
+<a href="https://nugo128.github.io/clinicdesk-modernization/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/modernization-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/modernization-light.png">
+    <img alt="Before and after: the AngularJS sample legacy app next to the upgraded Angular 22 app" src="assets/modernization-light.png" width="100%">
+  </picture>
+</a>
+</p>
+
+**AngularJS + .NET Framework → Angular 22 + .NET 10, step by step** — a sample legacy app built for this case study, upgraded with characterization tests written first, a side-by-side switchover, and before/after numbers measured from the repo.<br>
+Every step is its own commit, so the migration can be read like a story.
+
+**[Before / after demo →](https://nugo128.github.io/clinicdesk-modernization/)** · [Code](https://github.com/nugo128/clinicdesk-modernization)
 
 ## Experience
 
