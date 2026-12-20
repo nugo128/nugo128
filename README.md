@@ -9,17 +9,35 @@
 **I build the software a business runs on every day: schedules, bookings, back-office dashboards and admin tools.**<br>
 4+ years of full-stack .NET + Angular work on banking and national customs systems, now available for freelance projects.
 
-**[Live demo](https://nugo128.github.io/clinic-booking-demo/)** · **[Work with me](#work-with-me)** · Tbilisi, Georgia (UTC+4)
+**[Live demos](#projects)** · **[Work with me](#work-with-me)** · Tbilisi, Georgia (UTC+4)
 
 ## What I build
 
 - **Booking and scheduling systems** — calendars, availability rules, reminders, no double-booking.
 - **Admin dashboards** — data grids, filters, stats and the everyday actions your team clicks all day.
 - **Internal tools** — replace the spreadsheet or the slow legacy screen with something fast and tested.
+- **AI features in business apps** — document extraction, with the checks and human review that make it safe to rely on.
 
 ## Projects
 
-### 1. Clinic booking dashboard
+### 1. AI invoice intake (Tallyline)
+
+<p>
+<a href="https://nugo128.github.io/invoice-intake-ai/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/tallyline-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/tallyline-light.png">
+    <img alt="Invoice review screen: the PDF on the left with the source of each value highlighted, extracted fields with confidence scores on the right, and a caught error where the line items don't add up to the subtotal" src="assets/tallyline-light.png" width="100%">
+  </picture>
+</a>
+</p>
+
+**AI invoice and receipt intake** — drop in a PDF or a photo; Claude extracts the vendor, dates, line items and totals, each with a confidence score. Fifteen rules check the maths, tax, dates and duplicates, and a reviewer approves before anything counts. Click a field to see where it was read on the page.<br>
+ASP.NET Core (.NET 10), EF Core, Angular 22, background processing, an audit trail and CSV/JSON export. The live demo replays recorded extractions of the sample documents; run it locally with your own API key to read your files.
+
+**[Live demo →](https://nugo128.github.io/invoice-intake-ai/)** · [Code](https://github.com/nugo128/invoice-intake-ai)
+
+### 2. Clinic booking dashboard
 
 <p>
 <a href="https://nugo128.github.io/clinic-booking-demo/">
@@ -36,7 +54,7 @@ Undo, keyboard shortcuts, light/dark themes and a real phone layout, covered by 
 
 **[Live demo →](https://nugo128.github.io/clinic-booking-demo/)** · [Code](https://github.com/nugo128/clinic-booking-demo)
 
-### 2. Clinic booking — full-stack
+### 3. Clinic booking — full-stack
 
 <p>
 <a href="https://nugo128.github.io/clinic-booking-fullstack/">
@@ -48,12 +66,12 @@ Undo, keyboard shortcuts, light/dark themes and a real phone layout, covered by 
 </a>
 </p>
 
-**The same product with a real back end** — ASP.NET Core (.NET 10) Minimal API and Angular 22 (signals, zoneless): sign-in with front-desk / doctor / admin roles, server-side booking rules shared with the browser, a background reminder job, an audit log, Docker and CI.<br>
+**The same product with a real back end** — ASP.NET Core (.NET 10) Minimal API and Angular 22 (signals, zoneless): sign-in with front-desk / doctor / admin roles, PostgreSQL with a database-level guard against double booking, a background reminder job, an audit log, Docker and CI.<br>
 The live demo runs the Angular app in the browser with an in-memory back end; the API runs locally with one command.
 
 **[Live demo →](https://nugo128.github.io/clinic-booking-fullstack/)** · [Code](https://github.com/nugo128/clinic-booking-fullstack)
 
-### 3. Legacy upgrade case study
+### 4. Legacy upgrade case study
 
 <p>
 <a href="https://nugo128.github.io/clinicdesk-modernization/">
